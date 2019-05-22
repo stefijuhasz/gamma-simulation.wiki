@@ -10,3 +10,8 @@ A szimuláció során felhasználásra kerül a Gamma keretrendszer által gener
 </p>
 
 ### Szimulátor használata
+
+<p align="justify">
+A vezérlő felület, valamint a hozzá szükséges egyéb kódok a kódgenerálás folyamatában jön létre. Ezután futtatható a szimuláció a ... elindításával. Indítás után egy grafikus felület jelenik meg a kényernyőn. Ebben az ablak bal oldalán találhatóak az állapotgépeknek a felhasználó által is beadható események. Ettől jobbra a szimulált rendszerben résztvevő komponensek egymás alatt. <br>
+A komponensek adatai három részre oszthatóak, megjelennek a komponens lehetséges bemeneti eseményei, a komponens lehetséges kimeneti eseményei, valamint a komponens állapotai. A komponens állapotainál a szimuláció futásának indítása után jelölve van az éppen aktuális állapot.
+</p>
